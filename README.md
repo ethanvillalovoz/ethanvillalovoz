@@ -1,7 +1,7 @@
 # Ethan Villalovoz
 
-I build and evaluate AI systems, with interests in robot learning
-and human feedback.
+I'm interested in how robots and other intelligent agents learn from experience
+and human feedback, generalize to new situations, and adapt with less supervision.
 
 I'm a computer science master's student at Georgia Tech.
 My background includes engineering internships at Microsoft
