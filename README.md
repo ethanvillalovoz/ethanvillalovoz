@@ -1,7 +1,10 @@
 # Ethan Villalovoz
 
-I’m a computer science master’s student at [Georgia Tech](https://www.gatech.edu/), focused on software engineering, applied AI, and robotics. Previously, I built and evaluated an AI agent prototype at [Microsoft](https://www.microsoft.com/) and developed C++/SQL reporting tools at [Google](https://about.google/). My research spans learning human preferences, LLM code generation, and human–robot interaction.
+I build and evaluate AI systems, with interests in robot learning
+and learning from human feedback.
 
-[website](https://ethanvillalovoz.com/) · [scholar](https://scholar.google.com/citations?user=CavKFp4AAAAJ&hl=en) · [linkedin](https://www.linkedin.com/in/ethanvillalovoz/) · [x](https://x.com/ethanvillalovoz)
+I'm a computer science master's student at Georgia Tech.
+My background includes engineering internships at Microsoft
+and Google and reward-learning research at CMU's Robotics Institute.
 
-ethan.villalovoz@gmail.com
+[Website](https://ethanvillalovoz.com/) · [Scholar](https://scholar.google.com/citations?user=CavKFp4AAAAJ) · [LinkedIn](https://www.linkedin.com/in/ethanvillalovoz/) · [Email](mailto:ethan.villalovoz@gmail.com)
